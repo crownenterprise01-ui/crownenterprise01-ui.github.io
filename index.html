@@ -28,10 +28,19 @@
   <p>Backtest Owl Uploader is a private tool used only by the owner of the Backtest Owl channel. It uses the YouTube Data API to upload the channel's own videos, thumbnails, captions and playlist entries. It is not offered to the public and does not access anyone else's account or data.</p>
   <p>See the <a href="privacy.html">Privacy Policy</a>.</p>
 
-  <h2>Disclaimer</h2>
-  <p>Educational content only. Not financial advice. Backtests are hypothetical and do not guarantee future results. Narration is AI-generated. Gold price data: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.</p>
+  <h2>Backtest Owl Publisher (TikTok)</h2>
+  <p>Backtest Owl Publisher lets the owner of the Backtest Owl channel post the channel's own educational short videos to a connected TikTok account. Before a video is posted, the user reviews it and chooses the caption, who can view it, whether comments, duets and stitches are allowed, and any commercial content disclosure. Posting uses TikTok's official Login Kit and Content Posting API. You can disconnect at any time from the app or in TikTok's settings.</p>
+  <p>See the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
 
-  <footer>© 2026 Backtest Owl · <a href="privacy.html">Privacy Policy</a></footer>
+  <h2>Disclaimer</h2>
+  <p>Educational content only. Not financial advice. Backtests are hypothetical and do not guarantee future results. Gold price data: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.</p>
+
+  <footer>© 2026 Backtest Owl · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></footer>
 </main>
+<script>
+// TikTok login redirect for Backtest Owl Publisher: hand the one-time code to the app running on this computer.
+(function(){var q=new URLSearchParams(location.search);var st=q.get("state")||"";
+if(q.get("code")&&st.indexOf("pub")===0){location.replace("http://localhost:8787/callback"+location.search);}})();
+</script>
 </body>
 </html>
